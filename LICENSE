@@ -1,9 +1,21 @@
-Copyright (c) 2026 jassim20. All rights reserved.
+MIT License
 
-This notice applies to the original project materials for which the copyright holder owns the relevant rights, including the schematic, PCB layout, fabrication files, design images, and technical documentation.
+Copyright (c) 2026 jassim20
 
-These materials are published for portfolio and reference purposes. No general license is granted to reproduce, modify, redistribute, manufacture from, or commercially exploit the protected materials without the copyright holder's prior written permission.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-This notice does not restrict rights granted under applicable law, rights granted under GitHub's Terms of Service, or rights under any applicable third-party licenses. Third-party materials remain subject to their respective terms.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-For permission requests, contact the copyright holder through the GitHub profile: https://github.com/jassim20
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
